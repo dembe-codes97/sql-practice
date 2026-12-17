@@ -6,3 +6,12 @@ INSERT INTO drinks VALUES (4, 'Flat White', 2.2, 'hot');
 INSERT INTO drinks VALUES (5, 'Cold Brew', 2.4, 'cold');
 INSERT INTO drinks VALUES (6, 'Mocha', 2.5, 'hot');
 INSERT INTO drinks VALUES (7, 'Iced Tea', 1.2, 'cold');
+
+
+CREATE TABLE orders (id INTEGER PRIMARY KEY, drink_id INTEGER, quantity INTEGER, customer TEXT);
+INSERT INTO orders VALUES (1, 1, 2, 'Customer A');
+INSERT INTO orders VALUES (2, 3, 1, 'Customer B');
+INSERT INTO orders VALUES (3, 6, 3, 'Customer A');
+INSERT INTO orders VALUES (4, 2, 1, 'Customer C');
+INSERT INTO orders VALUES (5, 1, 1, 'Customer C');
+INSERT INTO orders VALUES (6, 7, 2, 'Customer B');
