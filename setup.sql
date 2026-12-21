@@ -15,3 +15,14 @@ INSERT INTO orders VALUES (3, 6, 3, 'Customer A');
 INSERT INTO orders VALUES (4, 2, 1, 'Customer C');
 INSERT INTO orders VALUES (5, 1, 1, 'Customer C');
 INSERT INTO orders VALUES (6, 7, 2, 'Customer B');
+
+CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT);
+INSERT INTO customers VALUES (1, 'Customer A');
+INSERT INTO customers VALUES (2, 'Customer B');
+INSERT INTO customers VALUES (3, 'Customer C');
+
+ALTER TABLE orders ADD COLUMN customer_id INTEGER;
+UPDATE orders SET customer_id = 1 WHERE customer = 'Customer A';
+UPDATE orders SET customer_id = 2 WHERE customer = 'Customer B';
+UPDATE orders SET customer_id = 3 WHERE customer = 'Customer C';
+
